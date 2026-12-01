@@ -1,0 +1,24 @@
+# SPA 路由重定向配置（适用于 Netlify / Cloudflare Pages 等静态托管平台）
+
+# 主要棋类游戏路由
+/gomoku        /index.html   200
+/checkers      /index.html   200
+/reversi       /index.html   200
+/connectfour   /index.html   200
+/xiangqi       /index.html   200
+/tictactoe     /index.html   200
+/jungle        /index.html   200
+/tigerchicken  /index.html   200
+/straight      /index.html   200
+/hnefatafl     /index.html   200
+/tablut        /index.html   200
+
+# 消消看游戏路由
+/match3          /index.html   200
+/match3-classic  /index.html   200
+/match3-stars    /index.html   200
+/match3-happy    /index.html   200
+/match3-fruit    /index.html   200
+
+# 默认兜底路由
+/*             /index.html   200
