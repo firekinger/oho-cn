@@ -71,8 +71,8 @@ Play locally against friends (PvP) or challenge built-in AI opponents across mul
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/oho-game.git
-cd oho-game
+git clone https://github.com/firekinger/oho-cn.git
+cd oho-cn
 
 # 2. Install dependencies
 pnpm install
@@ -98,7 +98,7 @@ pnpm dev
 ## 📁 Project Structure
 
 ```text
-oho-game/
+oho-cn/
 ├── public/                     # Static assets (favicon, preview image, sound effects, _redirects)
 ├── src/
 │   ├── App.tsx                 # Root component & centralized route configuration

@@ -71,8 +71,8 @@
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/<your-username>/oho-game.git
-cd oho-game
+git clone https://github.com/firekinger/oho-cn.git
+cd oho-cn
 
 # 2. 安装依赖
 pnpm install
@@ -98,7 +98,7 @@ pnpm dev
 ## 📁 目录结构
 
 ```text
-oho-game/
+oho-cn/
 ├── public/                     # 静态资源（站点图标、预览图、胜利音效、_redirects）
 ├── src/
 │   ├── App.tsx                 # 应用根组件与路由配置
